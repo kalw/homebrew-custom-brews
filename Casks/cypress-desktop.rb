@@ -1,8 +1,8 @@
 cask 'cypress-desktop' do
 
-    version "16.5.0"
+    version "16.5.1"
     url "https://cdn.cypress.io/desktop/#{version}/darwin-x64/cypress.zip"
-    sha256 '1b06b756a3a07b683726919cbbdf9275815f5b66f93db418e77b6b72d3f1ba3d'
+    sha256 '960496c3d82d9f1013c12136294ce978d6d07dba01e799bd78535189d78d4ede'
     name 'Cypress desktop'
     homepage "https://www.cypress.io/"
 
