@@ -1,9 +1,9 @@
 class VaultKvSearch < Formula
   desc "vault-kv-search command line utiliy"
   homepage "https://github.com/xbglowx/vault-kv-search/releases"
-  version "0.7.2"
+  version "0.7.3"
   url "https://github.com/xbglowx/vault-kv-search/releases/download/v#{version}/vault-kv-search-darwin-amd64"
-  sha256 "d91a7159770573e18109d661c89fe9fe4c6f2f843a663e6c744246769575ed14"
+  sha256 "41030b36683805a269d84863adbbe6615cc59b49ac2de77b810841192bb5a05d"
 
   def install
     bin.mkpath
